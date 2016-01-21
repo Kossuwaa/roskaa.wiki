@@ -2,7 +2,12 @@
 
 # asd
 ## asd
-> asd
+
+| Otus | nimi | paino | Korkeus |
+|;...;||;...;||;...;||;...;|
+
+
+
 
 * [Tästä kissan kotiin](kissan_koti)
 * [Tästä koiran kotiin](koiran koti)
