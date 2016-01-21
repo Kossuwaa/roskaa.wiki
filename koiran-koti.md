@@ -1,2 +1,3 @@
 [Tästä takaisin](home)
-![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwja_qLXxrrKAhVJEiwKHfhqDOQQjRwIBw&url=http%3A%2F%2Fwww.themusicninja.com%2Famazing-dog-blood-middle-finger-ep%2F&bvm=bv.112064104,d.bGQ&psig=AFQjCNHL_EF-jxznQALeGG9Gr7lomPSe4g&ust=1453453583428515)
+
+![](http://papunet.net/sites/papunet.net/files/kuvapankki/Palikka_0.jpg)
