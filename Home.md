@@ -6,9 +6,9 @@
 
 | Otus | nimi | paino | korkeus | linkki  |
 |:---:|:---:|:---:|:---:|:---:|
-| lammas | keijo | 55 | 78 |   |
-| kissa | pete | 66 | 45 |   |
-| ERW  | sd | 54 | 45 |   |
+| lammas | keijo | 55 | 78 | [Confluence](https://fi.wikipedia.org/wiki/Confluence) |
+| kissa | pete | 66 | 45 | [Confluence](https://fi.wikipedia.org/wiki/Confluence) |
+| ERW  | sd | 54 | 45 | [Confluence](https://fi.wikipedia.org/wiki/Confluence) |
 
 
 
@@ -22,4 +22,3 @@
 1.  asd asd asd
 1.  asd asd asd
 1.  asd asd asd
-
