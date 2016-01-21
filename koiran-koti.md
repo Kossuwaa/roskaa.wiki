@@ -1,3 +1,2 @@
 [Tästä takaisin](home)
-
-![aikamoista](https://www.google.fi/imgres?imgurl=http://1.bp.blogspot.com/_6u3X0--r0vs/Smh3yhN8H5I/AAAAAAAAGDA/GgEmMyf6DoQ/s400/re2vih5.jpg&imgrefurl=http://resuomeksi2.blogspot.com/2008/07/viholliset.html&h=400&w=330&tbnid=mvFyazDreiOjUM:&docid=imCTKNKm3rQUWM&ei=Q5-gVsucF4bmywO9opvoBw&tbm=isch&ved=0ahUKEwiLyqexxrrKAhUG83IKHT3RBn0QMwgxKAMwAw)
+![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwja_qLXxrrKAhVJEiwKHfhqDOQQjRwIBw&url=http%3A%2F%2Fwww.themusicninja.com%2Famazing-dog-blood-middle-finger-ep%2F&bvm=bv.112064104,d.bGQ&psig=AFQjCNHL_EF-jxznQALeGG9Gr7lomPSe4g&ust=1453453583428515)
