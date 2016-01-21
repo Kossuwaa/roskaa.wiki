@@ -97,10 +97,12 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
   * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
+![](https://www.lucidchart.com/publicSegments/view/9295846b-2520-495a-a42e-7adaa5eec805/image.png)
+
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/9295846b-2520-495a-a42e-7adaa5eec805/image.png)
+![](https://camo.githubusercontent.com/a74d0f3753bd0e162a67fd1c425655f6914b7c3c/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f61666261613230352d303932342d343066382d613061312d3936653238316161666366352f696d6167652e706e67)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
